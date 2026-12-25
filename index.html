@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#4f6340">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="מתכונים">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-icon.png">
+<title>מתכונים</title>
+<link rel="stylesheet" href="style.css?v=e722de8e">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" data-nav="home">🍳 מתכונים</a>
+  <button class="nav-back" id="nav-back" type="button" aria-label="חזרה לדף הקודם" hidden>→ חזרה</button>
+</header>
+
+<main id="app">
+  <div class="loading">טוען…</div>
+</main>
+
+<template id="tpl-lock">
+  <section class="lock">
+    <div class="lock-card">
+      <div class="lock-icon">🔒</div>
+      <h1>מחברת המתכונים</h1>
+      <p>הכנסו דרך הקישור המשפחתי, או הקלידו את הסיסמה. המכשיר יזכור אתכם.</p>
+      <form id="lock-form">
+        <input id="lock-pass" type="password" autocomplete="current-password" placeholder="סיסמה משפחתית" required>
+        <button type="submit">כניסה</button>
+      </form>
+      <p class="lock-err" hidden>הסיסמה לא נכונה</p>
+    </div>
+  </section>
+</template>
+
+<script>fetch('ver.txt',{cache:'no-cache'}).then(r=>r.text()).then(v=>{v=v.trim();if(v&&v!=='e722de8ede27335d'&&sessionStorage.getItem('rl')!==v){sessionStorage.setItem('rl',v);location.reload();}}).catch(()=>{});</script>
+<script src="app.js?v=de27335d"></script>
+</body>
+</html>
